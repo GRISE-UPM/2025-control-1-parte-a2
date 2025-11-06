@@ -1,0 +1,6 @@
+es\grise\upm\profundizacion\subscriptionService\NullUserException.class
+es\grise\upm\profundizacion\subscriptionService\ExistingUserException.class
+es\grise\upm\profundizacion\subscriptionService\User.class
+es\grise\upm\profundizacion\subscriptionService\Delivery.class
+es\grise\upm\profundizacion\subscriptionService\LocalUserDoesNotHaveNullEMailException.class
+es\grise\upm\profundizacion\subscriptionService\SubscriptionService.class
