@@ -10,7 +10,7 @@ public class SubscriptionService {
 	/*
 	 * Constructor
 	 */
-	public SubscriptionService(Delivery delivery) {
+	public SubscriptionService() {
 		Collection <User> subscribers = new ArrayList<User>(); 
 		this.subscribers=subscribers;
 		
