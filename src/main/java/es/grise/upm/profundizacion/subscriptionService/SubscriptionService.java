@@ -42,19 +42,19 @@ public class SubscriptionService {
 		
 	}
 
-    private static class NullUserException extends Exception {
+    public static class NullUserException extends Exception {
 
         public NullUserException() {
         }
     }
 
-    private static class ExistingUserException extends Exception {
+    public static class ExistingUserException extends Exception {
 
         public ExistingUserException() {
         }
     }
 
-    private static class LocalUserDoesNotHaveNullEMailException extends Exception {
+    public static class LocalUserDoesNotHaveNullEMailException extends Exception {
 
         public LocalUserDoesNotHaveNullEMailException() {
         }
